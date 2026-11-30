@@ -1,0 +1,81 @@
+Date,Dish_Name,Quantity_Sold,Unit_Price,Total_Revenue
+2026-09-01,Zinger Burger,35,450,15750
+2026-09-01,Large Fajita Pizza,22,1400,30800
+2026-09-01,Beef Burger,18,550,9900
+2026-09-01,Medium Pepperoni Pizza,15,950,14250
+2026-09-02,Zinger Burger,38,450,17100
+2026-09-02,Large Fajita Pizza,25,1400,35000
+2026-09-02,Beef Burger,20,550,11000
+2026-09-02,Medium Pepperoni Pizza,18,950,17100
+2026-09-03,Zinger Burger,42,450,18900
+2026-09-03,Large Fajita Pizza,28,1400,39200
+2026-09-03,Beef Burger,22,550,12100
+2026-09-03,Medium Pepperoni Pizza,19,950,18050
+2026-09-04,Zinger Burger,65,450,29250
+2026-09-04,Large Fajita Pizza,48,1400,67200
+2026-09-04,Beef Burger,35,550,19250
+2026-09-04,Medium Pepperoni Pizza,32,950,30400
+2026-09-05,Zinger Burger,78,450,35100
+2026-09-05,Large Fajita Pizza,58,1400,81200
+2026-09-05,Beef Burger,42,550,23100
+2026-09-05,Medium Pepperoni Pizza,38,950,36100
+2026-09-06,Zinger Burger,72,450,32400
+2026-09-06,Large Fajita Pizza,52,1400,72800
+2026-09-06,Beef Burger,39,550,21450
+2026-09-06,Medium Pepperoni Pizza,35,950,33250
+2026-09-07,Zinger Burger,32,450,14400
+2026-09-07,Large Fajita Pizza,20,1400,28000
+2026-09-07,Beef Burger,16,550,8800
+2026-09-07,Medium Pepperoni Pizza,14,950,13300
+2026-09-08,Zinger Burger,36,450,16200
+2026-09-08,Large Fajita Pizza,23,1400,32200
+2026-09-08,Beef Burger,19,550,10450
+2026-09-08,Medium Pepperoni Pizza,16,950,15200
+2026-09-09,Zinger Burger,40,450,18000
+2026-09-09,Large Fajita Pizza,26,1400,36400
+2026-09-09,Beef Burger,21,550,11550
+2026-09-09,Medium Pepperoni Pizza,17,950,16150
+2026-09-10,Zinger Burger,44,450,19800
+2026-09-10,Large Fajita Pizza,30,1400,42000
+2026-09-10,Beef Burger,24,550,13200
+2026-09-10,Medium Pepperoni Pizza,20,950,19000
+2026-09-11,Zinger Burger,68,450,30600
+2026-09-11,Large Fajita Pizza,50,1400,70000
+2026-09-11,Beef Burger,36,550,19800
+2026-09-11,Medium Pepperoni Pizza,34,950,32300
+2026-09-12,Zinger Burger,82,450,36900
+2026-09-12,Large Fajita Pizza,62,1400,86800
+2026-09-12,Beef Burger,45,550,24750
+2026-09-12,Medium Pepperoni Pizza,40,950,38000
+2026-09-13,Zinger Burger,75,450,33750
+2026-09-13,Large Fajita Pizza,55,1400,77000
+2026-09-13,Beef Burger,41,550,22550
+2026-09-13,Medium Pepperoni Pizza,36,950,34200
+2026-09-14,Zinger Burger,30,450,13500
+2026-09-14,Large Fajita Pizza,19,1400,26600
+2026-09-14,Beef Burger,15,550,8250
+2026-09-14,Medium Pepperoni Pizza,13,950,12350
+2026-09-15,Zinger Burger,37,450,16650
+2026-09-15,Large Fajita Pizza,24,1400,33600
+2026-09-15,Beef Burger,18,550,9900
+2026-09-15,Medium Pepperoni Pizza,15,950,14250
+2026-09-16,Zinger Burger,41,450,18450
+2026-09-16,Large Fajita Pizza,27,1400,37800
+2026-09-16,Beef Burger,23,550,12650
+2026-09-16,Medium Pepperoni Pizza,18,950,17100
+2026-09-17,Zinger Burger,46,450,20700
+2026-09-17,Large Fajita Pizza,31,1400,43400
+2026-09-17,Beef Burger,25,550,13750
+2026-09-17,Medium Pepperoni Pizza,21,950,19950
+2026-09-18,Zinger Burger,70,450,31500
+2026-09-18,Large Fajita Pizza,52,1400,72800
+2026-09-18,Beef Burger,38,550,20900
+2026-09-18,Medium Pepperoni Pizza,35,950,33250
+2026-09-19,Zinger Burger,85,450,38250
+2026-09-19,Large Fajita Pizza,65,1400,91000
+2026-09-19,Beef Burger,47,550,25850
+2026-09-19,Medium Pepperoni Pizza,42,950,39900
+2026-09-20,Zinger Burger,76,450,34200
+2026-09-20,Large Fajita Pizza,56,1400,78400
+2026-09-20,Beef Burger,43,550,23650
+2026-09-20,Medium Pepperoni Pizza,38,950,36100
